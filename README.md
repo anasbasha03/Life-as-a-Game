@@ -1,113 +1,42 @@
-# 🎮 Life As A Game
+# Life As A Game
 
-**Life As A Game** is a gamified productivity web app that turns your daily tasks into XP, levels, and streaks — helping you build discipline like a game.
+A to-do list that plays like a game. Finish your daily tasks to earn XP, level up and keep your streak alive.
 
-Instead of forcing motivation, this app **rewards consistency**.
+**[Open the app](https://anasbasha03.github.io/Life-as-a-Game/)**: it runs in any browser, with no sign-up.
 
----
+![Dashboard with level, streak, daily tasks and weekly overview](docs/media/dashboard.png)
 
-## 🚀 Features
+## Features
 
-- ✅ **Daily Task Management**
-  - Add, complete, and delete daily tasks
-- 🎯 **XP & Level System**
-  - Completing tasks earns XP
-  - Level up automatically as XP increases
-- 🔥 **Streak Tracking**
-  - Tracks current and best streaks
-  - Resets streak if a day is missed
-- 📊 **Daily Progress Circle**
-  - Visual progress indicator for completed tasks
-- 📅 **Weekly Overview**
-  - Green = all tasks completed (win)
-  - Red = missed or incomplete day (lose)
-- 📈 **Monthly Stats**
-  - Total tasks, completed tasks, success rate
-- ⏱️ **Automatic Daily Reset**
-  - Tasks reset every day at midnight
-- 👤 **Player Profile**
-  - Enter your name and age on first visit
-  - Saved automatically using browser storage
-- 💾 **Offline & Persistent**
-  - Uses `localStorage`
-  - No login, no backend, no internet required
+- **Tasks and XP:** every finished task earns 20 XP. Each level needs 40 XP more than the one before.
+- **Streaks:** finish all tasks in a day and your streak grows. Miss one and it starts again.
+- **Weekly overview:** green for days you won, red for days you missed.
+- **Automatic daily reset:** tasks are unticked at midnight, with a countdown to the next day.
+- **Saved in your browser:** no account and no server. Your data stays on your device.
 
----
+## Built with
 
-## 🧠 How It Works
+HTML, CSS and plain JavaScript, with no frameworks or libraries. Progress is kept in the browser's `localStorage`.
 
-1. On first visit, enter your **name and age**
-2. Add daily tasks
-3. Complete tasks to gain **XP**
-4. Complete all tasks in a day to:
-   - Win the day
-   - Increase your streak
-5. Miss a day → streak resets
-6. Progress is saved automatically in your browser
+| File | What it holds |
+|---|---|
+| `index.html` | page structure |
+| `style.css` | layout, colors and animations |
+| `script.js` | tasks, XP and levels, streaks, daily reset, saving |
 
----
+## Run it yourself
 
-## 🛠️ Built With
+Download the project and open `index.html` in a browser. There is nothing to install.
 
-- **HTML** – structure  
-- **CSS** – styling & animations  
-- **JavaScript (Vanilla)** – logic & state management  
-- **localStorage** – data persistence  
+## Known limits
 
-No frameworks. No libraries. 100% lightweight.
+- Progress is stored per browser. A second device starts from zero, and clearing browser data deletes it.
+- "Monthly Stats" counts the current task list; it does not keep a history for the month yet.
 
----
+## Ideas for later
 
-## 🌐 How to Use on Any Device
+Cloud sync, achievements, sound effects and a light theme.
 
-### Option 1: GitHub Pages (Recommended)
-1. Upload this project to a GitHub repository
-2. Go to **Settings → Pages**
-3. Select:
-   - Source: `main`
-   - Folder: `/root`
-4. Save and get a public link like:
-https://yourusername.github.io/life-as-a-game/
-5. Open it on **any device**
+## License
 
-### Option 2: Local Use
-- Download the project
-- Open `index.html` in any browser
-
----
-
-## ⚠️ Important Notes
-
-- Data is stored **locally per device**
-- Opening on another device starts fresh
-- Clearing browser storage resets progress
-
----
-
-## 📌 Future Improvements (Planned)
-
-- Cloud sync (login support)
-- Achievements & badges
-- Sound effects
-- Mobile-first enhancements
-- Dark/light themes
-- Shareable progress stats
-
----
-
-## ❤️ Why This Project Exists
-
-Discipline is hard.  
-Games make effort rewarding.  
-
-**Life As A Game** combines both — so progress feels earned, not forced.
-
----
-
-## 📄 License
-
-This project is open-source and free to use for learning and personal productivity.
-
----
-
-**Build discipline. Level up life. 🎮**
+Free to use for learning and personal productivity.
